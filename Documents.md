@@ -1,2 +1,1 @@
-Welcome to the HI1031-lab wiki!
-
+[Wireframe](https://docs.google.com/presentation/d/1MnDxYTWAf6iNzywDrycqkvHUKaqqlH0_/edit?usp=sharing&ouid=102044857919201798268&rtpof=true&sd=true)
